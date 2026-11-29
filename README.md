@@ -3,19 +3,28 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&center=true&width=440&lines=Hi+%F0%9F%91%8B+I%27m+Aman+Ali;Full+Stack+Developer;AI+Systems+Builder;Open+Source+Contributor" alt="Typing SVG" />
 </p>
 
----
-
-## 🚀 About Me
-
-I'm **Aman Ali**, a full-stack engineer and open-source contributor building autonomous AI agents, developer tooling, and modern web & mobile applications.
-
-- 🧠 **AI & Agents:** Building autonomous agentic workflows, MCP servers, and LLM-powered developer tools.
-- ⚙️ **Systems & Backend:** Crafting high-performance services and CLI tools in Rust, Python, and TypeScript.
-- 📱 **Full-Stack & Mobile:** Creating intuitive, fast user experiences across web and cross-platform apps.
+<p align="center">
+  <a href="https://github.com/spidervirus?tab=followers">
+    <img src="https://img.shields.io/github/followers/spidervirus?label=Follow%20%40spidervirus&style=social" alt="Follow on GitHub" />
+  </a>
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=spidervirus&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
+</p>
 
 ---
 
-## 🛠️ Tech Stack
+### 🚀 About Me
+
+I'm **Aman Ali**, a full-stack engineer and open-source builder passionate about **autonomous AI agents**, **developer infrastructure**, and **systems programming**.
+
+- 🧠 **AI & Agentic Workflows:** Designing autonomous agent skills, Model Context Protocol (MCP) servers, and LLM-assisted developer tooling.
+- ⚡ **High-Performance Systems:** Engineering fast, reliable tools and network utilities in Rust, Python, and TypeScript.
+- 📱 **Modern Full-Stack:** Crafting sleek, responsive interfaces across web (React, Next.js, Tailwind) and mobile (Flutter).
+- 🔭 **Currently Building:** Expanding open-standard agent skills in [`stitch-skills`](https://github.com/spidervirus/stitch-skills) and self-hosted network tools in [`Tunly`](https://github.com/spidervirus/Tunly).
+
+---
+
+### 🛠️ Tech Stack
 
 <p align="left">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -32,22 +41,22 @@ I'm **Aman Ali**, a full-stack engineer and open-source contributor building aut
 
 ---
 
-## ⭐ Featured Projects
+### ⭐ Featured Open Source Projects
 
-| Project | Description | Tech Stack |
-|---|---|---|
-| [**Tunly**](https://github.com/spidervirus/Tunly) | Modern, lightweight, self-hosted ngrok alternative with auto-HTTPS via Caddy sidecar. | `Rust` `WebSockets` `Docker` |
-| [**stitch-skills**](https://github.com/spidervirus/stitch-skills) | Open standard Agent Skills library designed for Stitch MCP and modern AI coding agents. | `TypeScript` `MCP` `Agent Skills` |
-| [**styleprobe**](https://github.com/spidervirus/styleprobe) | Design system & token extractor from any live URL for AI coding agents. | `TypeScript` `Agent Skills` `CLI` |
-| [**ResearchAgent**](https://github.com/spidervirus/ResearchAgent) | Autonomous AI research agent with planning, tool execution, and source verification. | `Python` `LLM` `Agents` |
-| [**argowei**](https://github.com/spidervirus/argowei) | Self-hosted platform for discovering, profiling, and securing devices on private networks. | `Rust` `Networking` `Security` |
-| [**SheetGate**](https://github.com/spidervirus/SheetGate) | Turn Google Sheets into fast, cached JSON REST APIs & MCP servers for AI agents. | `PHP` `MCP` `REST` |
-| [**gitblame-ai**](https://github.com/spidervirus/gitblame-ai) | AI-powered code roaster & reviewer CLI using Claude AI. | `Python` `CLI` `Claude` |
-| [**Statsy**](https://github.com/spidervirus/Statsy) | Clean, self-hosted status pages deployed in 60 seconds. | `TypeScript` `DevOps` |
+| Project | Description | Stack | Stars |
+|---|---|---|---|
+| [**Tunly**](https://github.com/spidervirus/Tunly) | Modern, lightweight, self-hosted ngrok alternative with auto-HTTPS via Caddy sidecar. | `Rust` `WebSockets` `Docker` | [![Stars](https://img.shields.io/github/stars/spidervirus/Tunly?style=social)](https://github.com/spidervirus/Tunly) |
+| [**stitch-skills**](https://github.com/spidervirus/stitch-skills) | Open standard Agent Skills library designed for Stitch MCP and AI coding agents. | `TypeScript` `MCP` `Agent Skills` | [![Stars](https://img.shields.io/github/stars/spidervirus/stitch-skills?style=social)](https://github.com/spidervirus/stitch-skills) |
+| [**styleprobe**](https://github.com/spidervirus/styleprobe) | Design system & token extractor from any live URL for AI coding agents. | `TypeScript` `Agent Skills` `CLI` | [![Stars](https://img.shields.io/github/stars/spidervirus/styleprobe?style=social)](https://github.com/spidervirus/styleprobe) |
+| [**ResearchAgent**](https://github.com/spidervirus/ResearchAgent) | Autonomous AI research agent with planning, tool execution, and source verification. | `Python` `LLM` `Agents` | [![Stars](https://img.shields.io/github/stars/spidervirus/ResearchAgent?style=social)](https://github.com/spidervirus/ResearchAgent) |
+| [**argowei**](https://github.com/spidervirus/argowei) | Self-hosted platform for discovering, profiling, and securing devices on private networks. | `Rust` `Networking` `Security` | [![Stars](https://img.shields.io/github/stars/spidervirus/argowei?style=social)](https://github.com/spidervirus/argowei) |
+| [**SheetGate**](https://github.com/spidervirus/SheetGate) | Turn Google Sheets into fast, cached JSON REST APIs & MCP servers for AI agents. | `PHP` `MCP` `REST` | [![Stars](https://img.shields.io/github/stars/spidervirus/SheetGate?style=social)](https://github.com/spidervirus/SheetGate) |
+| [**gitblame-ai**](https://github.com/spidervirus/gitblame-ai) | AI-powered code roaster & reviewer CLI using Claude AI. | `Python` `CLI` `Claude` | [![Stars](https://img.shields.io/github/stars/spidervirus/gitblame-ai?style=social)](https://github.com/spidervirus/gitblame-ai) |
+| [**Statsy**](https://github.com/spidervirus/Statsy) | Clean, self-hosted status pages deployed in 60 seconds. | `TypeScript` `DevOps` | [![Stars](https://img.shields.io/github/stars/spidervirus/Statsy?style=social)](https://github.com/spidervirus/Statsy) |
 
 ---
 
-## 📈 GitHub Stats
+### 📈 GitHub Analytics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=spidervirus&show_icons=true&theme=radical" height="160" alt="GitHub Stats" />
@@ -60,7 +69,7 @@ I'm **Aman Ali**, a full-stack engineer and open-source contributor building aut
 
 ---
 
-## 🌐 Connect with Me
+### 🌐 Connect & Follow
 
 <p align="left">
   <a href="https://spidervirus.github.io" target="_blank">
@@ -76,17 +85,11 @@ I'm **Aman Ali**, a full-stack engineer and open-source contributor building aut
 
 ---
 
-## 🤝 Collaboration & Inquiries
+### 🤝 Support & Collaboration
 
-I'm always open to:
-- 🧠 AI agent architecture & Model Context Protocol (MCP) tooling
-- 📱 Cross-platform application development & developer tooling
-- 🌍 High-impact open-source initiatives
-
-Feel free to connect on [LinkedIn](https://www.linkedin.com/in/amanmohd/), follow me on [X](https://x.com/amanmohdali), or visit [spidervirus.github.io](https://spidervirus.github.io)!
+- 💡 **Enjoy my open source tools?** Leave a star on the repos you like or hit **Follow** above to stay updated on new agent tooling and systems projects!
+- 📬 **Reach out:** Feel free to connect on [LinkedIn](https://www.linkedin.com/in/amanmohd/), [X](https://x.com/amanmohdali), or visit [spidervirus.github.io](https://spidervirus.github.io).
 
 ---
-
-## 🎯 Philosophy
 
 > “Build tools that solve real problems, not just fill portfolios.”
